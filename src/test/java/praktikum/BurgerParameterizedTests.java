@@ -31,7 +31,7 @@ public class BurgerParameterizedTests extends BurgerTestsBase {
         this.fillingName = fillingName;
     }
 
-    @Parameterized.Parameters
+    @Parameterized.Parameters(name = "Цена булки: {0}, Цена соуса: {1}, Цена начинки: {2}, Сумма: {3}, Булка : {4}, Соус: {5}, Начинка: {6}")
     public static Object[][] data() {
         return new Object[][]{
                 {100f, 50f, 75f, 325f, "black bun", "hot sauce", "cutlet"},
